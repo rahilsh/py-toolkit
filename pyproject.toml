@@ -33,7 +33,7 @@ dependencies = [
 [project.optional-dependencies]
 pdf = ["pdf2image>=1.17.0"]
 db = ["psycopg2-binary>=2.9.13"]
-xml = ["xmltodict>=1.0.4"]
+xml = ["xmltodict>=1.0.6"]
 dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
