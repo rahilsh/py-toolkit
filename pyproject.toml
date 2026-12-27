@@ -31,7 +31,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-pdf = ["pdf2image>=1.17.0"]
+pdf = ["pdf2image>=1.17.1"]
 db = ["psycopg2-binary>=2.9.13"]
 xml = ["xmltodict>=1.0.4"]
 dev = [
